@@ -1,5 +1,6 @@
 # Starring platform
-## Team Members
+## Sezione introduttiva
+### Team Members
 * Andrea Coppari, 209198
 * Mattias Trettel, 209950
 * Tobias Carcereri, 209493
