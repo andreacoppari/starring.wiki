@@ -16,9 +16,9 @@
 * definizione di done
 
 ## Sezione sprint 1
-### Goal
-### Sprint planning
-### Test cases
-### Sprint review
-### Product backlog
-### sprint retrospective
+* Goal
+* Sprint planning
+* Test cases
+* Sprint review
+* Product backlog
+* sprint retrospective
