@@ -1,4 +1,4 @@
-# Starring platform
+# Starring platform - Milestone M5/M6
 ## Sezione introduttiva
 * Team Members
   * Andrea Coppari, 209198
