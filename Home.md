@@ -1,11 +1,11 @@
 # Starring platform
 ## Sezione introduttiva
 * Team Members
-> * Andrea Coppari, 209198
-> * Mattias Trettel, 209950
-> * Tobias Carcereri, 209493
-> * Stefano Rizzi, 209684
-     *ff
+  * Andrea Coppari, 209198
+  * Mattias Trettel, 209950
+  * Tobias Carcereri, 209493
+  * Stefano Rizzi, 209684
+
 * Project idea
 * Links 
 
