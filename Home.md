@@ -9,3 +9,17 @@
 ### Project idea
 ### Links
 > * 
+
+## Sezione generale
+### Organizzazione repo
+### Strategia di branching
+### link product backlog
+### definizione di done
+
+## Sezione sprint 1
+### Goal
+### Sprint planning
+### Test cases
+### Sprint review
+### Product backlog
+### sprint retrospective
