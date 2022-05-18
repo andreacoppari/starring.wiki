@@ -6,15 +6,14 @@
 * Tobias Carcereri, 209493
 * Stefano Rizzi, 209684
 
-### Project idea
-### Links
-> * 
+* Project idea
+* Links 
 
 ## Sezione generale
-### Organizzazione repo
-### Strategia di branching
-### link product backlog
-### definizione di done
+* Organizzazione repo
+* Strategia di branching
+* link product backlog
+* definizione di done
 
 ## Sezione sprint 1
 ### Goal
