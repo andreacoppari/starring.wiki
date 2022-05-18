@@ -6,7 +6,7 @@
   * Tobias Carcereri, 209493
   * Stefano Rizzi, 209684
 
-* Project idea
+* Project idea: Catalogo online di film
 * Links
   * Apiary
   * Heroku 
