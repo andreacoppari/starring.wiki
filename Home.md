@@ -7,7 +7,9 @@
   * Stefano Rizzi, 209684
 
 * Project idea
-* Links 
+* Links
+  * Apiary
+  * Heroku 
 
 ## Sezione generale
 * Organizzazione repo
