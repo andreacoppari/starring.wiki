@@ -13,7 +13,7 @@
 
 ## Sezione generale
 * Organizzazione repo
-* Strategia di branching
+* _Strategia di branching_:
 * link product backlog
 * definizione di done
 
