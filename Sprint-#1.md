@@ -8,4 +8,4 @@ Durante il planning abbiamo rivisto le priorità delle user stories, in particol
 ## Test cases
 ## Product backlog
 ## Sprint retrospective
-Per la retrospective abbiamo deciso di utilizzare una board da [metroretro.io](metroretro.io). Link: [https://metroretro.io/board/LB2UEGNH0TF4#](https://metroretro.io/board/LB2UEGNH0TF4#)
+Per la retrospective abbiamo deciso di utilizzare [metroretro.io](metroretro.io) un tool online che mette a disposizione una board personalizzabile sulla quale possono interagire più utenti contemporaneamente. Il seguente [link](https://metroretro.io/board/LB2UEGNH0TF4#) porta alla board prima citata con gli sticker dei membri del team progetto sezioni Good, Bad e Actions ovvero le soluzioni optate per risolvere i problemi (Bad) riscontati.
