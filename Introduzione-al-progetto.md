@@ -6,6 +6,7 @@ Nelle prime implementazioni la piattaforma considera solo le recensioni valutate
 La web app è stata deployata tramite Heroku, è online e si può raggiungere utilizzando il seguente link: [Starring](http://starring.herokuapp.com/)
 
 ## Il gruppo del progetto
+
 * Andrea Coppari, 209198
 * Mattias Trettel, 209950
 * Tobias Carcereri, 209493
