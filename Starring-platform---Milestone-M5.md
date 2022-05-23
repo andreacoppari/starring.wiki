@@ -22,8 +22,8 @@
 * index.js: contiene le API
 
 ### scraping
-data: contiene un json con i dati dei film
-Contiene script python per lo scraping dei dati da IMDb e per il sentiment-analysis delle recensioni
+* data: contiene un json con i dati dei film
+* Contiene script python per lo scraping dei dati da IMDb e per il sentiment-analysis delle recensioni
 
 ## Strategia di branching:
 Abbiamo creato un branch per ogni feature. Il branch feature/mern è stato utilizzato per cambiare framework di sviluppo da express-handlebars a React.
