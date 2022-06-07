@@ -9,7 +9,7 @@
 L'obiettivo del secondo sprint è quello di effettuare il deploy della web app con le funzionalità di personalizzazione e di moderazione della piattaforma. Inoltre ci siamo posti l'obiettivo di perfezionare il sistema di autenticazione e di scrivere i test per le chiamate API.
 
 ## Sprint planning
-Durante il planning abbiamo ripartito tra di noi le user stories, il testing e il deployment. Ci siamo resi conto che avremmo potuto lavorare in parallelo su tutte le user stories dando priorità al logout, che in parte era stato implementato nello Sprint #1 ed è l a user story che richiede meno tempo per lo sviluppo. Sotto il link allo Sprint backlog:
+Durante il planning abbiamo ripartito tra di noi le user stories, il testing e il deployment. Ci siamo resi conto che avremmo potuto lavorare in parallelo su tutte le user stories dando priorità al logout, che in parte era stato implementato nello Sprint #1 ed è la user story che richiede meno tempo per lo sviluppo. Sotto il link allo Sprint backlog:
 
 [https://docs.google.com/spreadsheets/d/1I--r-b9LCPwvv1Z0s4Sq3pHxpM37Yi3aw9SLJUZKraI](https://docs.google.com/spreadsheets/d/1I--r-b9LCPwvv1Z0s4Sq3pHxpM37Yi3aw9SLJUZKraI) 
 
@@ -37,7 +37,7 @@ Lo stack utilizzato è MERN (MongoDB + Express + React + NodeJS) + Python, MERN 
 
 ## Diagramma infrastrutturale del deploy finale, CI/CD
 
-Il deploy è stato effettuato su due diverse applicazioni "starring-server" per il server e "starring-client" per il client, entrambi su Heroku. Per CI/CD abbiamo utilizzato GitHub Actions, fare riferimento allo YAML sul repo per visualizzare la pipeline di deploy.
+Il deploy è stato effettuato su due diverse applicazioni "starring-server" per il server e "starring-client" per il client, entrambi su Heroku. Per CI/CD abbiamo utilizzato GitHub Actions, fare riferimento allo YAML sul repo ( [https://github.com/andreacoppari/starring/blob/main/.github/workflows/deploy.yml](https://github.com/andreacoppari/starring/blob/main/.github/workflows/deploy.yml) ) per visualizzare la pipeline di deploy.
 
 
 ## Conclusioni
