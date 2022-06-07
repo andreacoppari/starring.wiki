@@ -33,7 +33,9 @@ Per la seconda retrospective abbiamo optato per un semplice meeting. Il secondo 
 
 ## Stack tecnologico utilizzato
 
-Lo stack utilizzato è MERN (MongoDB + Express + React + NodeJS) + Python, MERN per client/server e Python per scraping e sentiment-analysis.
+Lo stack utilizzato è MERN (MongoDB + Express + React + NodeJS) + Python.
+
+MERN per lo sviluppo della piattaforma e Python per scraping e sentiment-analysis.
 
 ## Diagramma infrastrutturale del deploy finale, CI/CD
 
